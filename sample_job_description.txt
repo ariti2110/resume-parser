@@ -1,0 +1,56 @@
+JOB POSTING: Senior Backend Engineer
+
+Company: CloudTech Inc.
+Location: Remote
+Salary: $150k-$180k
+Level: Senior (5+ years)
+
+ABOUT THE ROLE
+We're looking for a talented Senior Backend Engineer to join our growing platform team.
+You'll own the design and implementation of critical microservices powering our SaaS platform
+used by 50k+ companies worldwide.
+
+RESPONSIBILITIES
+• Design, develop, and maintain scalable backend services using Python and FastAPI
+• Build and optimize data pipelines handling millions of events per day
+• Collaborate with Frontend engineers on API design and integration
+• Participate in system design reviews and architecture decisions
+• Mentor junior engineers and conduct code reviews
+• Contribute to DevOps automation and CI/CD pipelines
+• Document technical decisions and system architecture
+
+REQUIRED SKILLS
+• 5+ years of production experience with Python or similar backend language
+• Strong expertise in FastAPI, Django, or equivalent web frameworks
+• Database design and optimization (PostgreSQL, MongoDB preferred)
+• REST API and GraphQL design experience
+• Experience with Docker and containerization
+• Proficiency with Git and collaborative development practices
+• Understanding of microservices architecture patterns
+• Experience with cloud platforms (AWS, GCP, or Azure)
+• Strong problem-solving and communication skills
+
+NICE-TO-HAVE SKILLS
+• Kubernetes and orchestration experience
+• Message queue systems (Kafka, RabbitMQ)
+• Data processing with Spark or similar tools
+• Terraform or Infrastructure-as-Code tools
+• TypeScript or JavaScript
+• Elasticsearch or similar search technologies
+• AWS Lambda and serverless architecture
+• Performance profiling and optimization
+• Open source contributions
+
+BENEFITS
+• Competitive salary ($150k-$180k)
+• Stock options
+• Health, dental, vision insurance
+• 4 weeks PTO + holidays
+• Professional development budget
+• Remote-first culture
+• Flexible working hours
+
+ABOUT THE TEAM
+The platform team is 12 engineers building the core infrastructure that powers our SaaS.
+We value ownership, continuous learning, and writing high-quality, maintainable code.
+Tech stack: Python, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS.
